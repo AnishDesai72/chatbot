@@ -1,0 +1,53 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ai-chat-assistant-85984",
+          "appId": "1:627363978474:android:9dc78ab5725230bf628b93",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ai-chat-assistant-85984",
+          "configurations": {
+            "android": "1:627363978474:android:9dc78ab5725230bf628b93",
+            "ios": "1:627363978474:ios:1597b89d7552d884628b93",
+            "web": "1:627363978474:web:2d4ca0d8a596f85e628b93"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": [
+    {
+      "codebase": "default",
+      "source": "functions",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firestore-debug.log",
+        "ui-debug.log"
+      ],
+      "predeploy": [
+        "npm run --prefix functions build"
+      ]
+    }
+  ],
+  "emulators": {
+    "functions": {
+      "host": "0.0.0.0",
+      "port": 5001
+    },
+    "ui": {
+      "host": "0.0.0.0",
+      "port": 4000
+    }
+  }
+}
